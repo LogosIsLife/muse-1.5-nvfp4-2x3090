@@ -1,0 +1,15 @@
+# suite url=http://127.0.0.1:8099 2026-12-19 12:43:32 n=3
+PASS long_ctx  200K fresh                         ttft 134.516s  52.9 tok/s  reason 0  comp 39  acc 41.4%  cached 0  bg 0  | 652894
+PASS long_ctx  500K fresh                         ttft 442.6s  15.8 tok/s  reason 0  comp 44  acc 25.0%  cached 0  bg 0  | 961024
+PASS long_ctx  500K follow-up (cached prefix)     ttft 1.955s  16.4 tok/s  reason 0  comp 35  acc 24.2%  cached 514560  bg 0  | Falcon
+{
+ "long_ctx": {
+  "n": 3,
+  "pass": 3,
+  "ttft_median_s": 134.52,
+  "throughput_median_tps": 16.4,
+  "reasoning_median": 0,
+  "completion_median": 39,
+  "draft_accept_median_pct": 25.0
+ }
+}

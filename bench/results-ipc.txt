@@ -1,0 +1,27 @@
+######## P2P=ipc KV=auto K=15 2026-12-18 18:38:44
+   sanity: 391
+   sanity: Canberra
+   gen 30 tok @ 722.3 tok/s  (ttft 0.16s, prompt 155 tok, total 0.2s)
+ prose
+   gen 1500 tok @ 131.9 tok/s  (ttft 0.13s, prompt 168 tok, total 11.5s)
+ code
+   gen 1500 tok @ 260.0 tok/s  (ttft 0.12s, prompt 174 tok, total 5.9s)
+ prose
+   gen 1500 tok @ 131.5 tok/s  (ttft 0.14s, prompt 168 tok, total 11.5s)
+ code
+   gen 1500 tok @ 259.5 tok/s  (ttft 0.12s, prompt 174 tok, total 5.9s)
+prose 3000 tok in 25.2s = 118.9 tok/s
+code 4000 tok in 19.4s = 205.9 tok/s
+   x4 concurrent: 6000 tok = 339.3 tok/s aggregate
+   x8 concurrent: 12000 tok = 326.6 tok/s aggregate
+ prefill
+   prompt    1281 tok in    0.7s ->   1897 tok/s  (cached None)
+   prompt    4592 tok in    2.5s ->   1852 tok/s  (cached None)
+   prompt   22452 tok in   11.9s ->   1891 tok/s  (cached None)
+   prompt   89707 tok in   51.4s ->   1746 tok/s  (cached None)
+   prompt   89663 tok in   51.6s ->   1737 tok/s  (cached None)
+ images
+1 448x448 428 prompt tok 4.7s CORRECT 101
+4 896x896 4274 prompt tok 6.0s CORRECT 101, 108, 115, 122
+0, 78, 324.48 W, 22134 MiB
+1, 84, 304.14 W, 21150 MiB

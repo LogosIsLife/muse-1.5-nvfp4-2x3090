@@ -1,0 +1,5 @@
+# server logs (the live one keeps growing)
+*.log
+
+# machine-specific launcher settings
+local.env

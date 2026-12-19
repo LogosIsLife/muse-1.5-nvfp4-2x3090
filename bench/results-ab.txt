@@ -1,0 +1,82 @@
+######## k7-ipc (K=7) 18:43:37
+ready after 150s
+all-reduce backends (in dispatch order) for group 'tp:0' out of potential backends: ['FLASHINFER_PCIE_IPC', 'FLASHINFER', 'NCCL_SYMM_MEM', 'QUICK_REDU
+GPU KV cache size: 1,034,303 tokens, Maximum concurrency for 262,144 tokens per request: 3.95x
+   sanity: 391
+   sanity: Canberra
+   gen 30 tok @ 332.4 tok/s  (ttft 0.15s, prompt 155 tok, total 0.2s)
+ prose
+   gen 1500 tok @ 160.5 tok/s  (ttft 0.15s, prompt 168 tok, total 9.5s)
+ code
+   gen 1500 tok @ 199.9 tok/s  (ttft 0.16s, prompt 174 tok, total 7.7s)
+ prose
+   gen 1500 tok @ 160.1 tok/s  (ttft 0.16s, prompt 168 tok, total 9.5s)
+ code
+   gen 1500 tok @ 199.5 tok/s  (ttft 0.16s, prompt 174 tok, total 7.7s)
+prose 3000 tok in 23.2s = 129.3 tok/s
+code 4000 tok in 20.4s = 196.1 tok/s
+   x4 concurrent: 6000 tok = 471.5 tok/s aggregate
+   x8 concurrent: 12000 tok = 521.3 tok/s aggregate
+ prefill
+   prompt    4621 tok in    2.5s ->   1825 tok/s  (cached None)
+   prompt   22579 tok in   12.0s ->   1875 tok/s  (cached None)
+   prompt   89451 tok in   51.9s ->   1724 tok/s  (cached None)
+      1 Mean acceptance length: 2.44
+      1 Mean acceptance length: 4.16
+0, 79, 317.75 W, 21880 MiB
+1, 85, 309.23 W, 20896 MiB
+######## k11-ipc (K=11) 18:49:16
+ready after 162s
+all-reduce backends (in dispatch order) for group 'tp:0' out of potential backends: ['FLASHINFER_PCIE_IPC', 'FLASHINFER', 'NCCL_SYMM_MEM', 'QUICK_REDU
+GPU KV cache size: 1,014,155 tokens, Maximum concurrency for 262,144 tokens per request: 3.87x
+   sanity: 391
+   sanity: Canberra
+   gen 30 tok @ 377.0 tok/s  (ttft 0.12s, prompt 155 tok, total 0.2s)
+ prose
+   gen 1500 tok @ 141.0 tok/s  (ttft 0.13s, prompt 168 tok, total 10.8s)
+ code
+   gen 1500 tok @ 280.3 tok/s  (ttft 0.14s, prompt 174 tok, total 5.5s)
+ prose
+   gen 1500 tok @ 140.3 tok/s  (ttft 0.13s, prompt 168 tok, total 10.8s)
+ code
+   gen 1500 tok @ 279.3 tok/s  (ttft 0.14s, prompt 174 tok, total 5.5s)
+prose 3000 tok in 23.8s = 126.2 tok/s
+code 4000 tok in 20.3s = 197.4 tok/s
+   x4 concurrent: 6000 tok = 377.8 tok/s aggregate
+   x8 concurrent: 12000 tok = 385.4 tok/s aggregate
+ prefill
+   prompt    4621 tok in    2.5s ->   1815 tok/s  (cached None)
+   prompt   22579 tok in   12.2s ->   1849 tok/s  (cached None)
+   prompt   89451 tok in   51.9s ->   1723 tok/s  (cached None)
+      1 Mean acceptance length: 2.79
+      1 Mean acceptance length: 5.05
+0, 78, 285.24 W, 21994 MiB
+1, 87, 311.61 W, 21010 MiB
+######## k15-off (K=15 P2P=off) 18:55:17
+ready after 144s
+all-reduce backends (in dispatch order) for group 'tp:0' out of potential backends: ['FLASHINFER_PCIE_IPC', 'FLASHINFER', 'NCCL_SYMM_MEM', 'QUICK_REDU
+GPU KV cache size: 994,006 tokens, Maximum concurrency for 262,144 tokens per request: 3.79x
+   sanity: 391
+   sanity: Canberra
+   gen 30 tok @ 531.1 tok/s  (ttft 0.19s, prompt 155 tok, total 0.2s)
+ prose
+   gen 1500 tok @ 125.8 tok/s  (ttft 0.18s, prompt 168 tok, total 12.1s)
+ code
+   gen 1500 tok @ 180.1 tok/s  (ttft 0.18s, prompt 174 tok, total 8.5s)
+ prose
+   gen 1500 tok @ 125.6 tok/s  (ttft 0.15s, prompt 168 tok, total 12.1s)
+ code
+   gen 1500 tok @ 179.6 tok/s  (ttft 0.16s, prompt 174 tok, total 8.5s)
+prose 3000 tok in 33.1s = 90.6 tok/s
+code 4000 tok in 27.7s = 144.7 tok/s
+   x4 concurrent: 6000 tok = 245.1 tok/s aggregate
+   x8 concurrent: 12000 tok = 255.9 tok/s aggregate
+ prefill
+   prompt    4621 tok in    2.8s ->   1647 tok/s  (cached None)
+   prompt   22579 tok in   13.9s ->   1627 tok/s  (cached None)
+   prompt   89451 tok in   58.5s ->   1530 tok/s  (cached None)
+      1 Mean acceptance length: 2.20
+      1 Mean acceptance length: 5.00
+0, 80, 292.36 W, 22114 MiB
+1, 86, 290.39 W, 21130 MiB
+ALLDONE
